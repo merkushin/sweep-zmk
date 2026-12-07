@@ -1,0 +1,383 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="1338" viewBox="0 0 1090 1338" role="img" aria-labelledby="title description" xml:space="preserve">
+  <title id="title">Sweep keymap for macOS ABC and Russian</title>
+  <desc id="description">The 34-key split keyboard across its base, Space, Backspace and combined thumb layers. In Russian, Backspace plus N types a comma and Backspace plus M types a period.</desc>
+  <style>
+    text { font-family: system-ui, "DejaVu Sans", sans-serif; fill: #182e37; }
+    .heading { font-size: 36px; font-weight: 760; }
+    .section { font-size: 22px; font-weight: 720; }
+    .caption { font-size: 15px; fill: #405960; }
+    .label { font-size: 18px; font-weight: 680; text-anchor: middle; }
+    .small { font-size: 14px; }
+    .ru { fill: #09635a; }
+    .hold { font-size: 11px; font-weight: 600; fill: #435b64; text-anchor: middle; }
+    .key { fill: #fff; stroke: #b3c5c9; }
+    .layer { fill: #e5efff; stroke: #829ec6; }
+    .punct { fill: #d6f2e8; stroke: #398978; }
+    .transparent { fill: #f1f5f6; stroke: #9baeb2; stroke-dasharray: 4 3; }
+    .fallback { fill: #52666d; }
+  </style>
+  <rect width="1090" height="1338" fill="#eaf1f2"/>
+  <text x="35" y="56" class="heading">Sweep keymap</text>
+  <text x="36" y="85" class="caption">macOS <tspan font-weight="700">ABC</tspan> above <tspan class="ru" font-weight="700">Russian</tspan> when characters differ. Pairs show tap and Shift. Shift capitalizes letters.</text>
+  <g aria-label="Base">
+    <rect x="23" y="108" width="1044" height="275" rx="15" fill="#f8fbfb"/>
+    <text x="42" y="139" class="section">Base</text>
+    <text x="42" y="160" class="caption">Tap for letters and thumbs. Hold a home-row key for its modifier.</text>
+    <rect x="48" y="195" width="84" height="46" rx="7" class="key"/>
+    <text x="90" y="214" class="label">q</text>
+    <text x="90" y="232" class="label small ru">й</text>
+    <rect x="139" y="184" width="84" height="46" rx="7" class="key"/>
+    <text x="181" y="203" class="label">w</text>
+    <text x="181" y="221" class="label small ru">ц</text>
+    <rect x="230" y="173" width="84" height="46" rx="7" class="key"/>
+    <text x="272" y="192" class="label">e</text>
+    <text x="272" y="210" class="label small ru">у</text>
+    <rect x="321" y="179" width="84" height="46" rx="7" class="key"/>
+    <text x="363" y="198" class="label">r</text>
+    <text x="363" y="216" class="label small ru">к</text>
+    <rect x="412" y="181" width="84" height="46" rx="7" class="key"/>
+    <text x="454" y="200" class="label">t</text>
+    <text x="454" y="218" class="label small ru">е</text>
+    <rect x="603" y="181" width="84" height="46" rx="7" class="key"/>
+    <text x="645" y="200" class="label">y</text>
+    <text x="645" y="218" class="label small ru">н</text>
+    <rect x="694" y="179" width="84" height="46" rx="7" class="key"/>
+    <text x="736" y="198" class="label">u</text>
+    <text x="736" y="216" class="label small ru">г</text>
+    <rect x="785" y="173" width="84" height="46" rx="7" class="key"/>
+    <text x="827" y="192" class="label">i</text>
+    <text x="827" y="210" class="label small ru">ш</text>
+    <rect x="876" y="184" width="84" height="46" rx="7" class="key"/>
+    <text x="918" y="203" class="label">o</text>
+    <text x="918" y="221" class="label small ru">щ</text>
+    <rect x="967" y="195" width="84" height="46" rx="7" class="key"/>
+    <text x="1009" y="214" class="label">p</text>
+    <text x="1009" y="232" class="label small ru">з</text>
+    <rect x="48" y="246" width="84" height="46" rx="7" class="key"/>
+    <text x="90" y="260" class="label small">a</text>
+    <text x="90" y="274" class="label small ru">ф</text>
+    <text x="90" y="287" class="hold">Left Shift</text>
+    <rect x="139" y="235" width="84" height="46" rx="7" class="key"/>
+    <text x="181" y="249" class="label small">s</text>
+    <text x="181" y="263" class="label small ru">ы</text>
+    <text x="181" y="276" class="hold">Left Option</text>
+    <rect x="230" y="224" width="84" height="46" rx="7" class="key"/>
+    <text x="272" y="238" class="label small">d</text>
+    <text x="272" y="252" class="label small ru">в</text>
+    <text x="272" y="265" class="hold">Left Control</text>
+    <rect x="321" y="230" width="84" height="46" rx="7" class="key"/>
+    <text x="363" y="244" class="label small">f</text>
+    <text x="363" y="258" class="label small ru">а</text>
+    <text x="363" y="271" class="hold">Left Cmd</text>
+    <rect x="412" y="232" width="84" height="46" rx="7" class="key"/>
+    <text x="454" y="251" class="label">g</text>
+    <text x="454" y="269" class="label small ru">п</text>
+    <rect x="603" y="232" width="84" height="46" rx="7" class="key"/>
+    <text x="645" y="251" class="label">h</text>
+    <text x="645" y="269" class="label small ru">р</text>
+    <rect x="694" y="230" width="84" height="46" rx="7" class="key"/>
+    <text x="736" y="244" class="label small">j</text>
+    <text x="736" y="258" class="label small ru">о</text>
+    <text x="736" y="271" class="hold">Right Cmd</text>
+    <rect x="785" y="224" width="84" height="46" rx="7" class="key"/>
+    <text x="827" y="238" class="label small">k</text>
+    <text x="827" y="252" class="label small ru">л</text>
+    <text x="827" y="265" class="hold">Right Control</text>
+    <rect x="876" y="235" width="84" height="46" rx="7" class="key"/>
+    <text x="918" y="249" class="label small">l</text>
+    <text x="918" y="263" class="label small ru">д</text>
+    <text x="918" y="276" class="hold">Right Option</text>
+    <rect x="967" y="246" width="84" height="46" rx="7" class="key"/>
+    <text x="1009" y="260" class="label small">;  :</text>
+    <text x="1009" y="274" class="label small ru">ж</text>
+    <text x="1009" y="287" class="hold">Right Shift</text>
+    <rect x="48" y="297" width="84" height="46" rx="7" class="key"/>
+    <text x="90" y="316" class="label">z</text>
+    <text x="90" y="334" class="label small ru">я</text>
+    <rect x="139" y="286" width="84" height="46" rx="7" class="key"/>
+    <text x="181" y="305" class="label">x</text>
+    <text x="181" y="323" class="label small ru">ч</text>
+    <rect x="230" y="275" width="84" height="46" rx="7" class="key"/>
+    <text x="272" y="294" class="label">c</text>
+    <text x="272" y="312" class="label small ru">с</text>
+    <rect x="321" y="281" width="84" height="46" rx="7" class="key"/>
+    <text x="363" y="300" class="label">v</text>
+    <text x="363" y="318" class="label small ru">м</text>
+    <rect x="412" y="283" width="84" height="46" rx="7" class="key"/>
+    <text x="454" y="302" class="label">b</text>
+    <text x="454" y="320" class="label small ru">и</text>
+    <rect x="603" y="283" width="84" height="46" rx="7" class="key"/>
+    <text x="645" y="302" class="label">n</text>
+    <text x="645" y="320" class="label small ru">т</text>
+    <rect x="694" y="281" width="84" height="46" rx="7" class="key"/>
+    <text x="736" y="300" class="label">m</text>
+    <text x="736" y="318" class="label small ru">ь</text>
+    <rect x="785" y="275" width="84" height="46" rx="7" class="key"/>
+    <text x="827" y="294" class="label">,  &lt;</text>
+    <text x="827" y="312" class="label small ru">б</text>
+    <rect x="876" y="286" width="84" height="46" rx="7" class="key"/>
+    <text x="918" y="305" class="label">.  &gt;</text>
+    <text x="918" y="323" class="label small ru">ю</text>
+    <rect x="967" y="297" width="84" height="46" rx="7" class="key"/>
+    <text x="1009" y="326" class="label">/  ?</text>
+    <rect x="327" y="331" width="84" height="46" rx="7" class="layer"/>
+    <text x="369" y="350" class="label small">Backspace</text>
+    <text x="369" y="367" class="hold">Hold symbols</text>
+    <rect x="423" y="333" width="84" height="46" rx="7" class="key"/>
+    <text x="465" y="362" class="label">Tab</text>
+    <rect x="583" y="333" width="84" height="46" rx="7" class="key"/>
+    <text x="625" y="362" class="label">Enter</text>
+    <rect x="679" y="331" width="84" height="46" rx="7" class="layer"/>
+    <text x="721" y="350" class="label">Space</text>
+    <text x="721" y="367" class="hold">Hold numbers</text>
+  </g>
+  <g aria-label="Numbers and navigation">
+    <rect x="23" y="397" width="1044" height="275" rx="15" fill="#f8fbfb"/>
+    <text x="42" y="428" class="section">Numbers and navigation</text>
+    <text x="42" y="449" class="caption">Hold Space</text>
+    <rect x="48" y="484" width="84" height="46" rx="7" class="key"/>
+    <text x="90" y="513" class="label small">Insert</text>
+    <rect x="139" y="473" width="84" height="46" rx="7" class="key"/>
+    <text x="181" y="502" class="label">1  !</text>
+    <rect x="230" y="462" width="84" height="46" rx="7" class="key"/>
+    <text x="272" y="481" class="label">2  @</text>
+    <text x="272" y="499" class="label small ru">2  "</text>
+    <rect x="321" y="468" width="84" height="46" rx="7" class="key"/>
+    <text x="363" y="487" class="label">3  #</text>
+    <text x="363" y="505" class="label small ru">3  №</text>
+    <rect x="412" y="470" width="84" height="46" rx="7" class="transparent"/>
+    <text x="454" y="499" class="label fallback">↳</text>
+    <rect x="603" y="470" width="84" height="46" rx="7" class="key"/>
+    <text x="645" y="499" class="label">Home</text>
+    <rect x="694" y="468" width="84" height="46" rx="7" class="key"/>
+    <text x="736" y="497" class="label small">Page Down</text>
+    <rect x="785" y="462" width="84" height="46" rx="7" class="key"/>
+    <text x="827" y="491" class="label small">Page Up</text>
+    <rect x="876" y="473" width="84" height="46" rx="7" class="key"/>
+    <text x="918" y="502" class="label">End</text>
+    <rect x="967" y="484" width="84" height="46" rx="7" class="key"/>
+    <text x="1009" y="503" class="label">'  "</text>
+    <text x="1009" y="521" class="label small ru">э</text>
+    <rect x="48" y="535" width="84" height="46" rx="7" class="key"/>
+    <text x="90" y="564" class="label small">Delete</text>
+    <rect x="139" y="524" width="84" height="46" rx="7" class="key"/>
+    <text x="181" y="543" class="label">4  $</text>
+    <text x="181" y="561" class="label small ru">4  %</text>
+    <rect x="230" y="513" width="84" height="46" rx="7" class="key"/>
+    <text x="272" y="532" class="label">5  %</text>
+    <text x="272" y="550" class="label small ru">5  :</text>
+    <rect x="321" y="519" width="84" height="46" rx="7" class="key"/>
+    <text x="363" y="538" class="label">6  ^</text>
+    <text x="363" y="556" class="label small ru">6  ,</text>
+    <rect x="412" y="521" width="84" height="46" rx="7" class="transparent"/>
+    <text x="454" y="550" class="label fallback">↳</text>
+    <rect x="603" y="521" width="84" height="46" rx="7" class="key"/>
+    <text x="645" y="550" class="label">←</text>
+    <rect x="694" y="519" width="84" height="46" rx="7" class="key"/>
+    <text x="736" y="548" class="label">↓</text>
+    <rect x="785" y="513" width="84" height="46" rx="7" class="key"/>
+    <text x="827" y="542" class="label">↑</text>
+    <rect x="876" y="524" width="84" height="46" rx="7" class="key"/>
+    <text x="918" y="553" class="label">→</text>
+    <rect x="967" y="535" width="84" height="46" rx="7" class="key"/>
+    <text x="1009" y="554" class="label">"</text>
+    <text x="1009" y="572" class="label small ru">Э</text>
+    <rect x="48" y="586" width="84" height="46" rx="7" class="key"/>
+    <text x="90" y="615" class="label small">Caps Word</text>
+    <rect x="139" y="575" width="84" height="46" rx="7" class="key"/>
+    <text x="181" y="594" class="label">7  &amp;</text>
+    <text x="181" y="612" class="label small ru">7  .</text>
+    <rect x="230" y="564" width="84" height="46" rx="7" class="key"/>
+    <text x="272" y="583" class="label">8  *</text>
+    <text x="272" y="601" class="label small ru">8  ;</text>
+    <rect x="321" y="570" width="84" height="46" rx="7" class="key"/>
+    <text x="363" y="599" class="label">9  (</text>
+    <rect x="412" y="572" width="84" height="46" rx="7" class="key"/>
+    <text x="454" y="601" class="label">0  )</text>
+    <rect x="603" y="572" width="84" height="46" rx="7" class="transparent"/>
+    <text x="645" y="601" class="label fallback">↳</text>
+    <rect x="694" y="570" width="84" height="46" rx="7" class="key"/>
+    <text x="736" y="589" class="label">[  {</text>
+    <text x="736" y="607" class="label small ru">х</text>
+    <rect x="785" y="564" width="84" height="46" rx="7" class="key"/>
+    <text x="827" y="583" class="label">]  }</text>
+    <text x="827" y="601" class="label small ru">ъ</text>
+    <rect x="876" y="575" width="84" height="46" rx="7" class="key"/>
+    <text x="918" y="594" class="label">{</text>
+    <text x="918" y="612" class="label small ru">Х</text>
+    <rect x="967" y="586" width="84" height="46" rx="7" class="key"/>
+    <text x="1009" y="605" class="label">}</text>
+    <text x="1009" y="623" class="label small ru">Ъ</text>
+    <rect x="327" y="620" width="84" height="46" rx="7" class="transparent"/>
+    <text x="369" y="649" class="label fallback">↳</text>
+    <rect x="423" y="622" width="84" height="46" rx="7" class="key"/>
+    <text x="465" y="651" class="label">Esc</text>
+    <rect x="583" y="622" width="84" height="46" rx="7" class="transparent"/>
+    <text x="625" y="651" class="label fallback">↳</text>
+    <rect x="679" y="620" width="84" height="46" rx="7" class="transparent"/>
+    <text x="721" y="649" class="label fallback">↳</text>
+  </g>
+  <g aria-label="Symbols">
+    <rect x="23" y="686" width="1044" height="275" rx="15" fill="#f8fbfb"/>
+    <text x="42" y="717" class="section">Symbols</text>
+    <text x="42" y="738" class="caption">Hold Backspace</text>
+    <rect x="48" y="773" width="84" height="46" rx="7" class="transparent"/>
+    <text x="90" y="802" class="label fallback">↳</text>
+    <rect x="139" y="762" width="84" height="46" rx="7" class="key"/>
+    <text x="181" y="781" class="label">[  {</text>
+    <text x="181" y="799" class="label small ru">х</text>
+    <rect x="230" y="751" width="84" height="46" rx="7" class="key"/>
+    <text x="272" y="770" class="label">{</text>
+    <text x="272" y="788" class="label small ru">Х</text>
+    <rect x="321" y="757" width="84" height="46" rx="7" class="key"/>
+    <text x="363" y="776" class="label">}</text>
+    <text x="363" y="794" class="label small ru">Ъ</text>
+    <rect x="412" y="759" width="84" height="46" rx="7" class="transparent"/>
+    <text x="454" y="788" class="label fallback">↳</text>
+    <rect x="603" y="759" width="84" height="46" rx="7" class="key"/>
+    <text x="645" y="788" class="label">_</text>
+    <rect x="694" y="757" width="84" height="46" rx="7" class="key"/>
+    <text x="736" y="786" class="label">(</text>
+    <rect x="785" y="751" width="84" height="46" rx="7" class="key"/>
+    <text x="827" y="780" class="label">)</text>
+    <rect x="876" y="762" width="84" height="46" rx="7" class="key"/>
+    <text x="918" y="781" class="label">]  }</text>
+    <text x="918" y="799" class="label small ru">ъ</text>
+    <rect x="967" y="773" width="84" height="46" rx="7" class="key"/>
+    <text x="1009" y="792" class="label">~</text>
+    <text x="1009" y="810" class="label small ru">[</text>
+    <rect x="48" y="824" width="84" height="46" rx="7" class="key"/>
+    <text x="90" y="853" class="label">!</text>
+    <rect x="139" y="813" width="84" height="46" rx="7" class="key"/>
+    <text x="181" y="832" class="label">@</text>
+    <text x="181" y="850" class="label small ru">"</text>
+    <rect x="230" y="802" width="84" height="46" rx="7" class="key"/>
+    <text x="272" y="821" class="label">#</text>
+    <text x="272" y="839" class="label small ru">№</text>
+    <rect x="321" y="808" width="84" height="46" rx="7" class="key"/>
+    <text x="363" y="827" class="label">$</text>
+    <text x="363" y="845" class="label small ru">%</text>
+    <rect x="412" y="810" width="84" height="46" rx="7" class="key"/>
+    <text x="454" y="829" class="label">%</text>
+    <text x="454" y="847" class="label small ru">:</text>
+    <rect x="603" y="810" width="84" height="46" rx="7" class="key"/>
+    <text x="645" y="829" class="label">*</text>
+    <text x="645" y="847" class="label small ru">;</text>
+    <rect x="694" y="808" width="84" height="46" rx="7" class="key"/>
+    <text x="736" y="837" class="label">-  _</text>
+    <rect x="785" y="802" width="84" height="46" rx="7" class="key"/>
+    <text x="827" y="831" class="label">=  +</text>
+    <rect x="876" y="813" width="84" height="46" rx="7" class="key"/>
+    <text x="918" y="832" class="label">\  |</text>
+    <text x="918" y="850" class="label small ru">ё</text>
+    <rect x="967" y="824" width="84" height="46" rx="7" class="key"/>
+    <text x="1009" y="843" class="label">`  ~</text>
+    <text x="1009" y="861" class="label small ru">]  [</text>
+    <rect x="48" y="875" width="84" height="46" rx="7" class="transparent"/>
+    <text x="90" y="904" class="label fallback">↳</text>
+    <rect x="139" y="864" width="84" height="46" rx="7" class="transparent"/>
+    <text x="181" y="893" class="label fallback">↳</text>
+    <rect x="230" y="853" width="84" height="46" rx="7" class="transparent"/>
+    <text x="272" y="882" class="label fallback">↳</text>
+    <rect x="321" y="859" width="84" height="46" rx="7" class="transparent"/>
+    <text x="363" y="888" class="label fallback">↳</text>
+    <rect x="412" y="861" width="84" height="46" rx="7" class="transparent"/>
+    <text x="454" y="890" class="label fallback">↳</text>
+    <rect x="603" y="861" width="84" height="46" rx="7" class="punct"/>
+    <text x="645" y="880" class="label">^</text>
+    <text x="645" y="898" class="label small ru">,</text>
+    <rect x="694" y="859" width="84" height="46" rx="7" class="punct"/>
+    <text x="736" y="878" class="label">&amp;</text>
+    <text x="736" y="896" class="label small ru">.</text>
+    <rect x="785" y="853" width="84" height="46" rx="7" class="key"/>
+    <text x="827" y="882" class="label">+</text>
+    <rect x="876" y="864" width="84" height="46" rx="7" class="key"/>
+    <text x="918" y="883" class="label">|</text>
+    <text x="918" y="901" class="label small ru">Ё</text>
+    <rect x="967" y="875" width="84" height="46" rx="7" class="transparent"/>
+    <text x="1009" y="904" class="label fallback">↳</text>
+    <rect x="327" y="909" width="84" height="46" rx="7" class="transparent"/>
+    <text x="369" y="938" class="label fallback">↳</text>
+    <rect x="423" y="911" width="84" height="46" rx="7" class="transparent"/>
+    <text x="465" y="940" class="label fallback">↳</text>
+    <rect x="583" y="911" width="84" height="46" rx="7" class="transparent"/>
+    <text x="625" y="940" class="label fallback">↳</text>
+    <rect x="679" y="909" width="84" height="46" rx="7" class="transparent"/>
+    <text x="721" y="938" class="label fallback">↳</text>
+  </g>
+  <g aria-label="Keyboard controls">
+    <rect x="23" y="975" width="1044" height="275" rx="15" fill="#f8fbfb"/>
+    <text x="42" y="1006" class="section">Keyboard controls</text>
+    <text x="42" y="1027" class="caption">Hold Backspace and Space together</text>
+    <rect x="48" y="1062" width="84" height="46" rx="7" class="key"/>
+    <text x="90" y="1091" class="label">Reset</text>
+    <rect x="139" y="1051" width="84" height="46" rx="7" class="transparent"/>
+    <text x="181" y="1080" class="label fallback">↳</text>
+    <rect x="230" y="1040" width="84" height="46" rx="7" class="transparent"/>
+    <text x="272" y="1069" class="label fallback">↳</text>
+    <rect x="321" y="1046" width="84" height="46" rx="7" class="transparent"/>
+    <text x="363" y="1075" class="label fallback">↳</text>
+    <rect x="412" y="1048" width="84" height="46" rx="7" class="key"/>
+    <text x="454" y="1077" class="label small">BT profile 0</text>
+    <rect x="603" y="1048" width="84" height="46" rx="7" class="transparent"/>
+    <text x="645" y="1077" class="label fallback">↳</text>
+    <rect x="694" y="1046" width="84" height="46" rx="7" class="transparent"/>
+    <text x="736" y="1075" class="label fallback">↳</text>
+    <rect x="785" y="1040" width="84" height="46" rx="7" class="transparent"/>
+    <text x="827" y="1069" class="label fallback">↳</text>
+    <rect x="876" y="1051" width="84" height="46" rx="7" class="transparent"/>
+    <text x="918" y="1080" class="label fallback">↳</text>
+    <rect x="967" y="1062" width="84" height="46" rx="7" class="key"/>
+    <text x="1009" y="1091" class="label">Reset</text>
+    <rect x="48" y="1113" width="84" height="46" rx="7" class="key"/>
+    <text x="90" y="1142" class="label small">Bootloader</text>
+    <rect x="139" y="1102" width="84" height="46" rx="7" class="transparent"/>
+    <text x="181" y="1131" class="label fallback">↳</text>
+    <rect x="230" y="1091" width="84" height="46" rx="7" class="transparent"/>
+    <text x="272" y="1120" class="label fallback">↳</text>
+    <rect x="321" y="1097" width="84" height="46" rx="7" class="transparent"/>
+    <text x="363" y="1126" class="label fallback">↳</text>
+    <rect x="412" y="1099" width="84" height="46" rx="7" class="key"/>
+    <text x="454" y="1128" class="label small">BT profile 1</text>
+    <rect x="603" y="1099" width="84" height="46" rx="7" class="transparent"/>
+    <text x="645" y="1128" class="label fallback">↳</text>
+    <rect x="694" y="1097" width="84" height="46" rx="7" class="transparent"/>
+    <text x="736" y="1126" class="label fallback">↳</text>
+    <rect x="785" y="1091" width="84" height="46" rx="7" class="transparent"/>
+    <text x="827" y="1120" class="label fallback">↳</text>
+    <rect x="876" y="1102" width="84" height="46" rx="7" class="transparent"/>
+    <text x="918" y="1131" class="label fallback">↳</text>
+    <rect x="967" y="1113" width="84" height="46" rx="7" class="key"/>
+    <text x="1009" y="1142" class="label small">Bootloader</text>
+    <rect x="48" y="1164" width="84" height="46" rx="7" class="transparent"/>
+    <text x="90" y="1193" class="label fallback">↳</text>
+    <rect x="139" y="1153" width="84" height="46" rx="7" class="transparent"/>
+    <text x="181" y="1182" class="label fallback">↳</text>
+    <rect x="230" y="1142" width="84" height="46" rx="7" class="transparent"/>
+    <text x="272" y="1171" class="label fallback">↳</text>
+    <rect x="321" y="1148" width="84" height="46" rx="7" class="key"/>
+    <text x="363" y="1177" class="label small">Clear BT</text>
+    <rect x="412" y="1150" width="84" height="46" rx="7" class="key"/>
+    <text x="454" y="1179" class="label small">BT profile 2</text>
+    <rect x="603" y="1150" width="84" height="46" rx="7" class="transparent"/>
+    <text x="645" y="1179" class="label fallback">↳</text>
+    <rect x="694" y="1148" width="84" height="46" rx="7" class="transparent"/>
+    <text x="736" y="1177" class="label fallback">↳</text>
+    <rect x="785" y="1142" width="84" height="46" rx="7" class="transparent"/>
+    <text x="827" y="1171" class="label fallback">↳</text>
+    <rect x="876" y="1153" width="84" height="46" rx="7" class="transparent"/>
+    <text x="918" y="1182" class="label fallback">↳</text>
+    <rect x="967" y="1164" width="84" height="46" rx="7" class="transparent"/>
+    <text x="1009" y="1193" class="label fallback">↳</text>
+    <rect x="327" y="1198" width="84" height="46" rx="7" class="transparent"/>
+    <text x="369" y="1227" class="label fallback">↳</text>
+    <rect x="423" y="1200" width="84" height="46" rx="7" class="transparent"/>
+    <text x="465" y="1229" class="label fallback">↳</text>
+    <rect x="583" y="1200" width="84" height="46" rx="7" class="transparent"/>
+    <text x="625" y="1229" class="label fallback">↳</text>
+    <rect x="679" y="1198" width="84" height="46" rx="7" class="transparent"/>
+    <text x="721" y="1227" class="label fallback">↳</text>
+  </g>
+  <text x="36" y="1283" class="caption">↳ uses the binding from the next active layer below.</text>
+  <text x="36" y="1308" class="caption">For capitals on a thumb layer, hold a home-row Shift first, then hold the thumb key.</text>
+</svg>
